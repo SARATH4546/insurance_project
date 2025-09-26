@@ -1,0 +1,8 @@
+pandas
+scikit-learn
+flask
+gunicorn
+pydantic
+uvicorn
+pytest
+python-dotenv
